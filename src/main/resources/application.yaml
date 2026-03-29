@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: publisher
+  cloud:
+    gcp:
+      project-id: banking-project-491712
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/paycart
+    username: kollu
+    password: qlnKLO@1996
+    driver-class: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+app:
+  pubsub:
+    topic: transactions-topic
+    subscription: transactions-sub
+
+server:
+  port: 8083
